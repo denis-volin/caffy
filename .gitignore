@@ -15,3 +15,4 @@ DerivedData/
 *.swiftmodule
 *.swiftdoc
 Caffy.app/
+*.dmg

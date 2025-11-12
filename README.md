@@ -10,3 +10,5 @@ That's it for now!
 ---
 
 Created with the power of Cursor AI IDE (not sponsored).
+
+Icon source: [Sidewinder](https://macosicons.com/#/?icon=MgoXQJUBdH)
